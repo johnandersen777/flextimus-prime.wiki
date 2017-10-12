@@ -1,5 +1,4 @@
 **Breitenberg Vehicle (Simple Robot)**   
-
 Shy or aggressive robot that goes towards or away from light shined on sensor. Use of a sensor to detect if it is flipped over and use “wings" (actuators, motors or pistons) to right itself.
 
 **Laser Tag**  
