@@ -6,4 +6,4 @@ PWM is a fun way to play laser tag!
 * [Hacking](https://github.com/pdxjohnny/pulse-width-massacre/blob/master/HACKING.md)
 
 Weekly Progress Reports
-* [John](WRP John)
+* [John](WRP-John)
