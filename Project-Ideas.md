@@ -1,5 +1,5 @@
 **Laser Tag (Main Choice)**  
-Use a trigger or button input to shine a visible laser. Detect an incoming laser with sensor using and use some filtering technique to remove "ambient" light.
+Use a trigger or button input to shine a visible laser. Detect an incoming laser with sensor while explicitly filtering out ambient light.
 ***
 **Alternate Ideas**  
 
