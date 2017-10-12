@@ -7,3 +7,5 @@ PWM is a fun way to play laser tag!
 
 Weekly Progress Reports
 * [John](WPR-John)
+
+[Original Project Ideas](Project-Ideas)
