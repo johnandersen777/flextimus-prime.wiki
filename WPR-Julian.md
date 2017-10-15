@@ -1,0 +1,1 @@
+10/14- Narrowed down ideas for project with group. Edited project ideas page.
