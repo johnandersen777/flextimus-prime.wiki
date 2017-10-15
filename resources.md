@@ -14,4 +14,14 @@ https://os.mbed.com/platforms/ST-Nucleo-F042K6/
 
 ## Manufacturing things
 
+### EagleCAD
+
+https://hackaday.com/2016/09/22/making-a-pcb-eagle-part-1/
+
+https://hackaday.com/2016/09/23/making-a-pcb-eagle-part-2/
+
+https://hackaday.com/2016/09/29/creating-a-pcb-in-everything-eagle-drc-and-gerber-files/
+
+### Board routing
+
 https://github.com/psu-epl/psu-epl.github.com/wiki/a406-sop
