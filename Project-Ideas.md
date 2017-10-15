@@ -1,5 +1,21 @@
-**Digital Locking Device (Main Choice)**  
-Use a motion sensor to detect approaching person and prompt them to input a pass code using push buttons. Output some sort led sequence or potentially interface with a simple led screen.
+**Digital Locking Device -Box or Padlock (Main Choice)**  
+
+**Box**  
+Pros:
+* Less size constraints for hardware
+* Easier to add extra features if time permits
+
+Cons:
+* Requires fabrication of a larger container
+
+**Padlock**  
+Pros:
+* Does not require large container to work
+* Portable
+
+Cons:
+* Higher size constraints for hardware
+
 ***
 **Alternate Ideas**  
 
