@@ -9,8 +9,9 @@ All externally imposed and  identifiable project-specific  requirements are capt
 All requirements are  relevant to the proposed  project
 
 ***
-**Tentative List for Lock Project Parts**
-* LED screen or something comparable
+**Digital Lock Project**
+**Requirements**
+* Display screen for showing 
 * Locking mechanism
 * Push Buttons
 * Processor
