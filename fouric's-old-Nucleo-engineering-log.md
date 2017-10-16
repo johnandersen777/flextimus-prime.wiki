@@ -1,63 +1,64 @@
-2017-03-02:
+### 2017-03-02:
 
-The Nucleo-F042K6 arrived today. I took it out of its packaging, cloned https://github.com/texane/stlink, ran "make" in the root of that repo, cd'd to build/Release, and ran "sudo make install".
+The Nucleo-F042K6 arrived today. I took it out of its packaging, cloned `https://github.com/texane/stlink`, ran `make` in the root of that repo, `cd`d to `build/Release`, and ran `sudo make install`.
 
-Running "st-info --probe" gave me
+Running `st-info --probe` gave me
 
-st-info: error while loading shared libraries: libstlink-shared.so.1: cannot open shared object file: No such file or directory
+    st-info: error while loading shared libraries: libstlink-shared.so.1: cannot open shared object file: No such file or directory
 
-A quick "find / -name libstlink-shared.so.1 2> /dev/null" revealed
+A quick `find / -name libstlink-shared.so.1 2> /dev/null` revealed
 
-/usr/local/lib/libstlink-shared.so.1
+    /usr/local/lib/libstlink-shared.so.1
 
-Huh, that looks right. I went back to compiling.md at https://github.com/texane/stlink/blob/master/doc/compiling.md and found that I needed to run "sudo ldconfig", so I did. Then re-running "st-info --probe" gave me
+Huh, that looks right. I went back to `compiling.md` at `https://github.com/texane/stlink/blob/master/doc/compiling.md` and found that I needed to run `sudo ldconfig`, so I did. Then re-running `st-info --probe` gave me
 
-Found 1 stlink programmers
+    Found 1 stlink programmers
 
 ...which was good, because I had my Nucleo plugged in.
 
-I also had to install "gdb-arm-none-eabi" in order to get GCC and GDB.
+I also had to install `gdb-arm-none-eabi` in order to get GCC and GDB.
 
-After looking around on the internet for some example code, I found http://eleceng.dit.ie/frank/arm/BareMetalSTM32F042Nucleo/index.html, with a project called "Blinky".
+After looking around on the internet for some example code, I found `http://eleceng.dit.ie/frank/arm/BareMetalSTM32F042Nucleo/index.html`, with a project called `Blinky`.
 
-I downloaded it to nucleo/, untarred it, then edited the LIBSPEC line in the Makefile to read
+I downloaded it to `nucleo/`, untarred it, then edited the LIBSPEC line in the Makefile to read
 
-LIBSPEC=-L /usr/lib/gcc/arm-none-eabi/4.9.3/armv6-m
+    LIBSPEC=-L /usr/lib/gcc/arm-none-eabi/4.9.3/armv6-m
 
-...which I got using "find" with "armv6-m".
+...which I got using `find / -name armv6-m 2>/dev/null`.
 
-Running "st-util" gave me
+Running `st-util` gave me
 
-st-util 1.3.1-4-g9d08810
-2017-03-02T17:34:13 INFO src/common.c: Loading device parameters....
-2017-03-02T17:34:13 INFO src/common.c: Device connected is: F04x device, id 0x10006445
-2017-03-02T17:34:13 INFO src/common.c: SRAM size: 0x1800 bytes (6 KiB), Flash: 0x8000 bytes (32 KiB) in pages of 1024 bytes
-2017-03-02T17:34:13 INFO src/gdbserver/gdb-server.c: Chip ID is 00000445, Core ID is  0bb11477.
-2017-03-02T17:34:13 INFO src/gdbserver/gdb-server.c: Listening at *:4242...
-2017-03-02T17:34:15 INFO src/gdbserver/gdb-server.c: Found 4 hw breakpoint registers
-2017-03-02T17:34:15 INFO src/gdbserver/gdb-server.c: GDB connected.
-2017-03-02T17:34:19 INFO src/common.c: Attempting to write 1024 (0x400) bytes to stm32 address: 134217728 (0x8000000)
-Flash page at addr: 0x08000000 erased
-2017-03-02T17:34:19 INFO src/common.c: Finished erasing 1 pages of 1024 (0x400) bytes
-2017-03-02T17:34:19 INFO src/common.c: Starting Flash write for VL/F0/F3 core id
-2017-03-02T17:34:19 INFO src/flash_loader.c: Successfully loaded flash loader in sram
-2017-03-02T17:34:19 INFO src/common.c: Starting verification of write complete
-2017-03-02T17:34:19 INFO src/common.c: Flash written and verified! jolly good!
+    st-util 1.3.1-4-g9d08810
+    2017-03-02T17:34:13 INFO src/common.c: Loading device parameters....
+    2017-03-02T17:34:13 INFO src/common.c: Device connected is: F04x device, id 0x10006445
+    2017-03-02T17:34:13 INFO src/common.c: SRAM size: 0x1800 bytes (6 KiB), Flash: 0x8000 bytes (32 KiB) in pages of 1024 bytes
+    2017-03-02T17:34:13 INFO src/gdbserver/gdb-server.c: Chip ID is 00000445, Core ID is  0bb11477.
+    2017-03-02T17:34:13 INFO src/gdbserver/gdb-server.c: Listening at *:4242...
+    2017-03-02T17:34:15 INFO src/gdbserver/gdb-server.c: Found 4 hw breakpoint registers
+    2017-03-02T17:34:15 INFO src/gdbserver/gdb-server.c: GDB connected.
+    2017-03-02T17:34:19 INFO src/common.c: Attempting to write 1024 (0x400) bytes to stm32 address: 134217728 (0x8000000)
+    Flash page at addr: 0x08000000 erased
+    2017-03-02T17:34:19 INFO src/common.c: Finished erasing 1 pages of 1024 (0x400) bytes
+    2017-03-02T17:34:19 INFO src/common.c: Starting Flash write for VL/F0/F3 core id
+    2017-03-02T17:34:19 INFO src/flash_loader.c: Successfully loaded flash loader in sram
+    2017-03-02T17:34:19 INFO src/common.c: Starting verification of write complete
+    2017-03-02T17:34:19 INFO src/common.c: Flash written and verified! jolly good!
 
-I then switched to another terminal and ran "arm-none-eabi-gdb main.elf"
 
-Running "tar extended-remote :4242" in GDB gave me
+I then switched to another terminal and ran `arm-none-eabi-gdb main.elf`
 
-Remote debugging using :4242
-0x08001920 in ?? ()
+Running `tar extended-remote :4242` in GDB gave me
+
+    Remote debugging using :4242
+    0x08001920 in ?? ()
 
 Looks good so far! Now all I have to do is load the binary:
 
-(gdb) load
-Loading section .text, size 0x270 lma 0x8000000
-Start address 0x8000000, load size 624
-Transfer rate: 1 KB/sec, 624 bytes/write.
-(gdb)
+    (gdb) load
+    Loading section .text, size 0x270 lma 0x8000000
+    Start address 0x8000000, load size 624
+    Transfer rate: 1 KB/sec, 624 bytes/write.
+    (gdb)
 
 
 
