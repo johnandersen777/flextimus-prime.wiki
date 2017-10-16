@@ -7,3 +7,10 @@ All requirements are  abstract, verifiable,  unambiguous, traceable,  and realis
 All externally imposed and  identifiable project-specific  requirements are captured
 
 All requirements are  relevant to the proposed  project
+
+***
+**Tentative List for Lock Project Parts**
+* LED screen or something comparable
+* Locking mechanism
+* Push Buttons
+* Processor
