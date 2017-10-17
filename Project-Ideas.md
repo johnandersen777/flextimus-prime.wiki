@@ -1,4 +1,10 @@
-**Digital Locking Device -Box or Padlock (Main Choice)**  
+**Posture Detector**  
+Flex sensor (maybe a gyro if we have extra time) that attaches to the back of the neck and plays a sound/uses a motor to alert you when your posture is poor.
+
+
+***
+**Alternate Ideas**  
+**Digital Locking Device -Box or Padlock**  
 
 **Box**  
 Pros:
@@ -16,14 +22,8 @@ Pros:
 Cons:
 * Higher size constraints for hardware
 
-***
-**Alternate Ideas**  
-
 **Breitenberg Vehicle (Simple Robot)**   
 Shy or aggressive robot that goes towards or away from light shined on sensor. Use of a sensor to detect if it is flipped over and use “wings" (actuators, motors or pistons) to right itself.
-
-**Posture Detector**  
-Flex sensor (maybe a gyro if we have extra time) that attaches to the back of the neck and plays a sound/uses a motor to alert you when your posture is poor.
 
 **Laser Tag**  
 Use a trigger or button input to shine a visible laser. Detect an incoming laser with sensor while explicitly filtering out ambient light.
