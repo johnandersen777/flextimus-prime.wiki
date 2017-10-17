@@ -1,9 +1,9 @@
-Welcome to the Pulse Width Massacre project wiki.
+Welcome to the Flex Sensor project wiki.
 
-PWM is a fun way to play laser tag!
+Something posture!
 
-* [Source](https://github.com/pdxjohnny/pulse-width-massacre/)
-* [Hacking](https://github.com/pdxjohnny/pulse-width-massacre/blob/master/HACKING.md)
+* [Source](https://github.com/pdxjohnny/flex-sensor/)
+* [Hacking](https://github.com/pdxjohnny/flex-sensor/blob/master/HACKING.md)
 
 Weekly Progress Reports
 * [John](WPR-John)
