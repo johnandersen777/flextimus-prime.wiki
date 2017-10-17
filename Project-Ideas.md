@@ -1,4 +1,4 @@
-**Posture Detector**  
+**Posture Detector (Main Choice)**  
 Flex sensor (maybe a gyro if we have extra time) that attaches to the back of the neck and plays a sound/uses a motor to alert you when your posture is poor.
 
 
