@@ -7,5 +7,6 @@ Something posture!
 
 Weekly Progress Reports
 * [John](WPR-John)
+* [Julian](https://github.com/pdxjohnny/flex-sensor/wiki/WPR-Julian)
 
 [Original Project Ideas](Project-Ideas)
