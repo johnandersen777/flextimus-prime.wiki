@@ -12,6 +12,8 @@ http://eleceng.dit.ie/frank/arm/BareMetalSTM32F042Nucleo/index.html
 
 https://os.mbed.com/platforms/ST-Nucleo-F042K6/
 
+http://www.st.com/en/microcontrollers/stm32f042k6.html
+
 ## Manufacturing things
 
 ### EagleCAD
