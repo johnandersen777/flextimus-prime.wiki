@@ -7,3 +7,4 @@
 
 1. Renamed everything
 2. Ordered board
+3. Started as group the detailed requirements for the board
