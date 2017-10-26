@@ -1,7 +1,8 @@
 **Week 3**
 
 Narrowed down ideas for project with group. Edited project ideas page.
+Helped select main project and worked on project proposal.
 ***
 **Week 4**
 
-Helped select main project and worked on project proposal.
+Discussed the tentative selection of components for the first draft of schematic.
