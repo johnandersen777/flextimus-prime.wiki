@@ -4,6 +4,7 @@ Something posture!
 
 * [Source](https://github.com/pdxjohnny/flex-sensor/)
 * [Hacking](https://github.com/pdxjohnny/flex-sensor/blob/master/HACKING.md)
+* [Schematic](https://github.com/pdxjohnny/flextimus-prime/blob/master/preliminary-board.sch)
 
 Weekly Progress Reports
 * [John](WPR-John)
