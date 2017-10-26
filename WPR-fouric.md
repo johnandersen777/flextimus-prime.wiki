@@ -10,3 +10,15 @@
 * Write "quick start" document for the Nucleo.
 * Tidy "resources" page.
 * Start engineering log.
+
+## Week 4
+
+### Done:
+* Created preliminary schematic in EagleCAD.
+### To-do:
+* Develop bare-minimum code necessary to read data from the flex sensor.
+* Order the bare MCUs in bulk.
+* Tidy old engineering log.
+* Write "quick start" document for the Nucleo.
+* Tidy "resources" page.
+* Start engineering log.
