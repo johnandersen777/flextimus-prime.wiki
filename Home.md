@@ -10,5 +10,6 @@ Weekly Progress Reports
 * [Julian](https://github.com/pdxjohnny/flex-sensor/wiki/WPR-Julian)
 * [Nathan](WPR-Nathan)
 * [Max](WPR-Max)
+* [Grant](WPR-fouric)
 
 [Original Project Ideas](Project-Ideas)
