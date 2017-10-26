@@ -26,6 +26,8 @@ https://hackaday.com/2016/09/29/creating-a-pcb-in-everything-eagle-drc-and-gerbe
 
 https://github.com/oresat/oresat-solar/blob/master/1u_panel/eagle/lib/STM32F042K.lbr
 
+https://learn.sparkfun.com/tutorials/using-eagle-schematic
+
 ### Board routing
 
 https://github.com/psu-epl/psu-epl.github.com/wiki/a406-sop
