@@ -62,48 +62,48 @@ Looks good so far! Now all I have to do is load the binary:
 
 
 
-2017-03-03:
+### 2017-03-03:
 
-Interesting. As the blinky program was written to the Nucleo's flash, when I plugged it in again, the program started running right away. When I ran st-link and it connected to the board, the blinking stopped. After poking around on the Github page for stlink, I was reminded that gdb allows you to abbreviate commands; this time, instead of "target extended-remote :4242", I just ran "tar ext :4242" and got the same results.
+Interesting. As the blinky program was written to the Nucleo's flash, when I plugged it in again, the program started running right away. When I ran st-link and it connected to the board, the blinking stopped. After poking around on the Github page for stlink, I was reminded that gdb allows you to abbreviate commands; this time, instead of "target extended-remote :4242", I just ran `tar ext :4242` and got the same results.
 
-After some more poking around, I discover that the stlink repo comes with a GDB stub with a correct memory map. Apparently, the SRAM start address is 0x20000000, and the flash start address is 0x80000000. Oh, hey, there's example code in stlink/doc/app-example/main.c ! Wait, just kidding, it's for an application that runs on a host machine and talks to the Nucleo. The example "Blinky" code that I found online loads to the flash by default. I want to change that. Oh, there's a "main.map" file here. It's long and complicated, is it what I want? After renaming it and rebuilding the project, it becomes clear that main.map is output from arm-none-eabi-ld, which used linker-script.ld to generate it. I wonder what's in there?
+After some more poking around, I discover that the stlink repo comes with a GDB stub with a correct memory map. Apparently, the SRAM start address is `0x20000000`, and the flash start address is `0x80000000`. Oh, hey, there's example code in `stlink/doc/app-example/main.c`! Wait, just kidding, it's for an application that runs on a host machine and talks to the Nucleo. The example "Blinky" code that I found online loads to the flash by default. I want to change that. Oh, there's a "main.map" file here. It's long and complicated, is it what I want? After renaming it and rebuilding the project, it becomes clear that `main.map` is output from arm-none-eabi-ld, which used `linker-script.ld` to generate it. I wonder what's in there?
 
-This linker script looks awful. The syntax is horrendous. At least there was a comment that hinted at where to find command syntax. Interestingly, this script puts the flash start address at 0x08000000. What?
+This linker script looks awful. The syntax is horrendous. At least there was a comment that hinted at where to find command syntax. Interestingly, this script puts the flash start address at `0x08000000`. What?
 
 
 
-2017-03-24:
+### 2017-03-24:
 
 I have returned from my Nucleo hacking hiatus prompted by the horror that is PSU engineering classes. Because I am working on battlebox right now, I had to redownload, compile, and install the stlink project. Back to trying to figure out how the memory map works...
 
 I think that I'll paste it here, just so I don't have to keep switching back and forth between spacemacs buffers to reference it:
 
-MEMORY {
-    flash : org = 0x08000000, len = 32k
-    ram : org = 0x20000000, len = 6k
-}
+`MEMORY {`
+    `flash : org = 0x08000000, len = 32k`
+    `ram : org = 0x20000000, len = 6k`
+`}`
   
-SECTIONS {
-	. = ORIGIN(flash);
-        .text : {
-		  *(.vectors); /* The interrupt vectors */
-		  *(.text);
-        } >flash
-	. = ORIGIN(ram);
-        .data : {
-	  INIT_DATA_VALUES = LOADADDR(.data);
-	  INIT_DATA_START = .;
-	    *(.data);
-	  INIT_DATA_END = .;
-        } >ram AT>flash
-	BSS_START = .;
-	.bss : {
+`SECTIONS {`
+	`. = ORIGIN(flash);`
+        `.text : {`
+		  `*(.vectors); /* The interrupt vectors */`
+		  `*(.text);`
+        `} >flash`
+	`. = ORIGIN(ram);`
+        `.data : {`
+	  `INIT_DATA_VALUES = LOADADDR(.data);`
+	  `INIT_DATA_START = .;`
+	    `*(.data);`
+	  `INIT_DATA_END = .;`
+        `} >ram AT>flash`
+	`BSS_START = .;`
+	`.bss : {`
 	  
-	    *(.bss);
+	    `*(.bss);`
 	  
-	} > ram
-	BSS_END = .;
-}
+	`} > ram`
+	`BSS_END = .;`
+`}`
 
 
 
