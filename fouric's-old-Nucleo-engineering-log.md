@@ -78,34 +78,32 @@ I have returned from my Nucleo hacking hiatus prompted by the horror that is PSU
 
 I think that I'll paste it here, just so I don't have to keep switching back and forth between spacemacs buffers to reference it:
 
-`MEMORY {`
-    `flash : org = 0x08000000, len = 32k`
-    `ram : org = 0x20000000, len = 6k`
-`}`
-  
-`SECTIONS {`
-	`. = ORIGIN(flash);`
-        `.text : {`
-		  `*(.vectors); /* The interrupt vectors */`
-		  `*(.text);`
-        `} >flash`
-	`. = ORIGIN(ram);`
-        `.data : {`
-	  `INIT_DATA_VALUES = LOADADDR(.data);`
-	  `INIT_DATA_START = .;`
-	    `*(.data);`
-	  `INIT_DATA_END = .;`
-        `} >ram AT>flash`
-	`BSS_START = .;`
-	`.bss : {`
-	  
-	    `*(.bss);`
-	  
-	`} > ram`
-	`BSS_END = .;`
-`}`
-
-
+    MEMORY {
+        flash : org = 0x08000000, len = 32k
+        ram : org = 0x20000000, len = 6k
+    }
+    
+    SECTIONS {
+        . = ORIGIN(flash);
+        .text : {
+            *(.vectors); /* The interrupt vectors */
+            *(.text);
+        } >flash
+        . = ORIGIN(ram);
+        .data : {
+            INIT_DATA_VALUES = LOADADDR(.data);
+            INIT_DATA_START = .;
+            *(.data);
+            INIT_DATA_END = .;
+        } >ram AT>flash
+        BSS_START = .;
+        .bss : {
+        
+            *(.bss);
+        
+        } > ram
+        BSS_END = .;
+    }
 
 2017-03-25:
 
