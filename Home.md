@@ -1,16 +1,14 @@
-Welcome to the Flex Sensor project wiki.
+Welcome to the Flextimus Prime wiki.
 
-Something posture!
-
-* [Source](https://github.com/pdxjohnny/flex-sensor/)
-* [Hacking](https://github.com/pdxjohnny/flex-sensor/blob/master/HACKING.md)
+* [Source](https://github.com/pdxjohnny/flextimus-prime/)
+* [Hacking](https://github.com/pdxjohnny/flextimus-prime/blob/master/HACKING.md)
 * [Schematic](https://github.com/pdxjohnny/flextimus-prime/blob/master/preliminary-board.sch)  
-     [(Schematic EPF file)](https://github.com/pdxjohnny/flextimus-prime/blob/master/flextimus-prime/eagle.epf)
+* [Schematic EPF file](https://github.com/pdxjohnny/flextimus-prime/blob/master/flextimus-prime/eagle.epf)
+* [Project Management](Project-Management)
 
 Weekly Progress Reports
 * [John](WPR-John)
-* [Julian](https://github.com/pdxjohnny/flex-sensor/wiki/WPR-Julian)
-* [Nathan](WPR-Nathan)
+* [Julian](WPR-Julian)
 * [Max](WPR-Max)
 * [Grant](WPR-fouric)
 
