@@ -1,4 +1,4 @@
-Max: -3 for buzzers
+Max: -2.75 for buzzers
 
 Julian: .75 to Max for buzzer
 
