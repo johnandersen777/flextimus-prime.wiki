@@ -2,17 +2,17 @@
 
 ### Nucleo
 
-https://octopart.com/stm32f042k6t6-stmicroelectronics-34084834
+STM32F042K6 sourcing: https://octopart.com/stm32f042k6t6-stmicroelectronics-34084834
 
-https://os.mbed.com/platforms/ST-Nucleo-F042K6/
+Mbed Nucleo page: https://os.mbed.com/platforms/ST-Nucleo-F042K6/
 
-http://ebrombaugh.studionebula.com/embedded/stm32f042breakout/index.html
+STM32F042 breakout: http://ebrombaugh.studionebula.com/embedded/stm32f042breakout/index.html
 
-http://eleceng.dit.ie/frank/arm/BareMetalSTM32F042Nucleo/index.html
+Bare metal STM32F042: http://eleceng.dit.ie/frank/arm/BareMetalSTM32F042Nucleo/index.html
 
-https://os.mbed.com/platforms/ST-Nucleo-F042K6/
+STM32F042K6 resources page: http://www.st.com/en/microcontrollers/stm32f042k6.html
 
-http://www.st.com/en/microcontrollers/stm32f042k6.html
+STM32F0xx technical reference manual: http://www.st.com/resource/en/reference_manual/dm00031936.pdf
 
 ## Manufacturing things
 
