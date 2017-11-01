@@ -16,3 +16,6 @@
 * Tidy "resources" page.
 * Start engineering log.
 * Test buzzer circuit given in https://product.tdk.com/info/en/catalog/datasheets/piezoelectronic_buzzer_ps_en.pdf
+* Remove crystal oscillator from schematic.
+* Tidy schematic and add nice documentation blocks.
+* Add buzzer circuit to schematic.
