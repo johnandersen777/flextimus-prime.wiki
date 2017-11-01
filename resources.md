@@ -16,7 +16,10 @@ STM32F0xx technical reference manual: http://www.st.com/resource/en/reference_ma
 
 ### Programming
 
-STM32F042 programming: https://hackaday.com/2017/08/04/take-the-blue-pill-and-go-forth/
+STM32F042 programming:
+ * https://hackaday.com/2017/08/04/take-the-blue-pill-and-go-forth/
+ * https://hackaday.com/2017/04/19/moving-forth-with-mecrisp-stellaris-and-embello/
+ * https://hackaday.com/2017/03/30/the-2-32-bit-arduino-with-debugging/
 
 # Manufacturing things
 
