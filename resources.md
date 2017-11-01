@@ -1,6 +1,6 @@
-## Microcontroller things
+# Microcontroller things
 
-### Nucleo
+## Nucleo
 
 STM32F042K6 sourcing: https://octopart.com/stm32f042k6t6-stmicroelectronics-34084834
 
@@ -14,9 +14,13 @@ STM32F042K6 resources page: http://www.st.com/en/microcontrollers/stm32f042k6.ht
 
 STM32F0xx technical reference manual: http://www.st.com/resource/en/reference_manual/dm00031936.pdf
 
-## Manufacturing things
+### Programming
 
-### EagleCAD
+STM32F042 programming: https://hackaday.com/2017/08/04/take-the-blue-pill-and-go-forth/
+
+# Manufacturing things
+
+## EagleCAD
 
 https://hackaday.com/2016/09/22/making-a-pcb-eagle-part-1/
 
@@ -28,6 +32,6 @@ https://github.com/oresat/oresat-solar/blob/master/1u_panel/eagle/lib/STM32F042K
 
 https://learn.sparkfun.com/tutorials/using-eagle-schematic
 
-### Board routing
+## Board routing
 
 https://github.com/psu-epl/psu-epl.github.com/wiki/a406-sop
