@@ -10,5 +10,6 @@
 * Go over lecture slides here <https://docs.google.com/presentation/d/14qTQldwl_LYgN2BvS51Xs07PyqLRH-UexUUyt0-gy-w/edit#slide=id.p35> and run through the checklist on slide 31. 
 * Remove my comments. I'm leaving them there for now just for documentations sake.
 * Run ERC obviously.
+* Also add test points freaking everywhere.
 
 **Board Layout**  
