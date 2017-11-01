@@ -12,7 +12,9 @@ Bare metal STM32F042: http://eleceng.dit.ie/frank/arm/BareMetalSTM32F042Nucleo/i
 
 STM32F042K6 resources page: http://www.st.com/en/microcontrollers/stm32f042k6.html
 
-STM32F0xx technical reference manual: http://www.st.com/resource/en/reference_manual/dm00031936.pdf
+Documents:
+ * STM32F0xx technical reference manual: http://www.st.com/resource/en/reference_manual/dm00031936.pdf
+ * STM32F0xx datasheet: http://www.st.com/resource/en/datasheet/stm32f042k6.pdf
 
 ### Programming
 
