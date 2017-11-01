@@ -10,8 +10,9 @@
 * Created preliminary schematic in EagleCAD.
 ### To-do:
 * Develop bare-minimum code necessary to read data from the flex sensor.
-* Order the bare MCUs in bulk.
+* Order components.
 * Tidy old engineering log.
 * Write "quick start" document for the Nucleo.
 * Tidy "resources" page.
 * Start engineering log.
+* Test buzzer circuit given in https://product.tdk.com/info/en/catalog/datasheets/piezoelectronic_buzzer_ps_en.pdf
