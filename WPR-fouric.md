@@ -8,14 +8,14 @@
 
 ### Done:
 * Created preliminary schematic in EagleCAD.
+
+## Week 5
+* Helped to finish EagleCAD schematic, including adding buzzer circuit and documentation blocks.
+* Tidied old Nucleo engineering log.
+* Created Nucleo software quickstart guide.
+
 ### To-do:
 * Develop bare-minimum code necessary to read data from the flex sensor.
 * Order components.
-* Tidy old engineering log.
-* Write "quick start" document for the Nucleo.
-* Tidy "resources" page.
 * Start engineering log.
 * Test buzzer circuit given in https://product.tdk.com/info/en/catalog/datasheets/piezoelectronic_buzzer_ps_en.pdf
-* Remove crystal oscillator from schematic.
-* Tidy schematic and add nice documentation blocks.
-* Add buzzer circuit to schematic.
