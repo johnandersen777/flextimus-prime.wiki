@@ -2,7 +2,7 @@ Welcome to the Flextimus Prime wiki.
 
 * [Source](https://github.com/pdxjohnny/flextimus-prime/)
 * [Hacking](https://github.com/pdxjohnny/flextimus-prime/blob/master/HACKING.md)
-* [Schematic](https://github.com/pdxjohnny/flextimus-prime/blob/master/preliminary-board.sch)  
+* [Final Schematic](https://github.com/pdxjohnny/flextimus-prime/blob/master/final-schematic.sch)  
 * [Schematic EPF file](https://github.com/pdxjohnny/flextimus-prime/blob/master/flextimus-prime/eagle.epf)
 * [Project Schedule](https://github.com/pdxjohnny/flextimus-prime/blob/master/Team7_FlextimusPrime_Schedule.mpp)
 
