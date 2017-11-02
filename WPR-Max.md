@@ -31,3 +31,21 @@ Next week:
 * Finish final schematic
 * Begin board layout
 * Possess physical parts
+
+**Week 4**
+
+Accomplished:
+* Finish final schematic
+* Began board layout
+* Possess a portion of physical parts
+* Created project schedule
+
+Problems:
+* Difficulties finding specific parts for schematic, available parts chosen
+* Possess all parts needed for prototype, missing some from parts list for PCB
+
+To do:
+* Finish ordering parts for PCB
+* Finish preliminary board layout
+* Document full processor functionality
+* Create first protoype
