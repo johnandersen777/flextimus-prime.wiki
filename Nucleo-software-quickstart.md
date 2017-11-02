@@ -1,0 +1,16 @@
+## Nucleo software setup:
+### Linux
+* clone and build `https://github.com/texane/stlink`
+* install `gdb-arm-none-eabi` from repos
+* run `sudo ldconfig`
+* OPTIONAL: test setup with example code
+ * download and extract `http://eleceng.dit.ie/frank/arm/BareMetalSTM32F042Nucleo/blinky.tar.gz`
+ * find the location of the file `armv6-m` using `find / -name armv6-m 2>/dev/null` or whatever
+ * edit the Makefile's LIBSPEC line to read `LIBSPEC=-L /PATH/TO/FILE/HERE`
+ * build with `make`
+ * plug in Nucleo
+ * run `st-util` to start debugging/flashing daemon
+ * grab a new terminal, switch to example code directory, and run `arm-none-eabi-gdb main.elf`
+ * attach to debugging daemon using `tar extended-remote :4242`
+ * load code using `load`
+ * resume executing using `cont`
