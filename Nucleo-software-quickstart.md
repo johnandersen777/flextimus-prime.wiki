@@ -8,9 +8,9 @@
   * find the location of the file `armv6-m` using `find / -name armv6-m 2>/dev/null` or whatever
   * edit the Makefile's LIBSPEC line to read `LIBSPEC=-L /PATH/TO/FILE/HERE`
   * build with `make`
-  * plug in Nucleo
-  * run `st-util` to start debugging/flashing daemon
-  * grab a new terminal, switch to example code directory, and run `arm-none-eabi-gdb main.elf`
-  * attach to debugging daemon using `tar extended-remote :4242`
-  * load code using `load`
-  * resume executing using `cont`
+* plug in Nucleo
+* run `st-util` to start debugging/flashing daemon
+* grab a new terminal, switch to code directory, and run `arm-none-eabi-gdb main.elf`
+* attach to debugging daemon using `tar extended-remote :4242`
+* load code using `load`
+* resume executing using `cont`
