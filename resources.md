@@ -24,6 +24,10 @@ STM32F042 programming:
  * https://hackaday.com/2017/04/19/moving-forth-with-mecrisp-stellaris-and-embello/
  * https://hackaday.com/2017/03/30/the-2-32-bit-arduino-with-debugging/
 
+**Available GPIO Pins**  
+
+The Nucleo-32 STM32F042 board comes with GPIO header pins for ports A (registers' base address: 0x48000000), B (registers' base address: 0x48000400) and F (registers' base address: 0x48001400). Specifically, the pins are A0–A12, B0, B1, B3–B7, F0, and F1.
+ 
 # Manufacturing things
 
 ## EagleCAD
