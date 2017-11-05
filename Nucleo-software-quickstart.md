@@ -11,7 +11,7 @@
 * run `sudo ldconfig`
 * OPTIONAL: test setup with example code
   * download and extract `http://eleceng.dit.ie/frank/arm/BareMetalSTM32F042Nucleo/blinky.tar.gz`
-  * find the location of the file `armv6-m` using `find / -name armv6-m 2>/dev/null` or whatever
+  * find the location of the file `armv6-m` using `find / -name armv6-m 2>/dev/null` or whatever; there will be several entries, pick the one like `/usr/lib/gcc/arm-non-eabi/x.x.x/armv6-m`
   * edit the Makefile's LIBSPEC line to read `LIBSPEC=-L /PATH/TO/FILE/HERE`
   * build with `make`
 * plug in Nucleo
