@@ -14,8 +14,9 @@ Set up project schedule in MS Project
 ***
 **Week 6**  
 
+Got Nucleo dev board running on Linux system  
+Found documentation for GPIO pin layout and memory mapped addresses  
+
 To do list:  
-Get nucleo dev board running  
-Find addresses for STM32 gpio pins  
 Test code to light up some LED's / buzzer  
 Get pseudocode for project started
