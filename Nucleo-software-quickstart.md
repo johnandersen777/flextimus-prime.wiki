@@ -1,7 +1,13 @@
 ## Nucleo software setup:
 ### Linux
 * clone and build `https://github.com/texane/stlink`
+  * `git clone https://github.com/texane/stlink`
+  * `cd stlink`
+  * `make`
+  * `cd build/Release`
+  * `sudo make install`
 * install `gdb-arm-none-eabi` from repos
+  * `sudo apt install gdb-arm-none-eabi`
 * run `sudo ldconfig`
 * OPTIONAL: test setup with example code
   * download and extract `http://eleceng.dit.ie/frank/arm/BareMetalSTM32F042Nucleo/blinky.tar.gz`
