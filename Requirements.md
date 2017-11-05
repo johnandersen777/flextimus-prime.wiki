@@ -18,7 +18,7 @@ Flextimus-Prime is an easy and effective way to monitor your posture, for variou
 ## Project Background  
 Many of us in this day and age use computers frequently. Whether you are at home on your desktop, or at school working on your laptop, frequent computer use can create an issue with bad posture. You may hunch over your keyboard, causing bad posture in the back, neck, and shoulders. Your desk or chair may not be the right height for you leading to bad posture in the wrists. Even walking while looking down at your smartphone can promote bad posture. Over time, bad posture can cause pain and have a harmful effect on your day to day life.
 
-It is important to maintain a habit of good posture, and with Postu-Sense this will be easier than ever. With it, you can monitor your posture and will be notified when you have “bad” posture. This will help you create the habit of good posture, avoiding pain and harm from frequent bad posture, that can be exacerbated by our modern lifestyles.
+It is important to maintain a habit of good posture, and with Flextimus-Prime this will be easier than ever. With it, you can monitor your posture and will be notified when you have “bad” posture. This will help you create the habit of good posture, avoiding pain and harm from frequent bad posture, that can be exacerbated by our modern lifestyles.
 
 ## Requirements  
 **Functionality:**  
