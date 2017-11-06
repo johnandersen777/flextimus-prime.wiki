@@ -12,3 +12,4 @@
 ##  Week 5
 
 1. Started on prototype
+2. Got the board up and running and will commit the code up on Monday.
