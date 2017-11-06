@@ -24,6 +24,7 @@ STM32F042 programming:
  * https://hackaday.com/2017/04/19/moving-forth-with-mecrisp-stellaris-and-embello/
  * https://hackaday.com/2017/03/30/the-2-32-bit-arduino-with-debugging/
  * Starterware http://www.st.com/en/embedded-software/stsw-stm32048.html
+ * GPIO Tutorial http://hertaville.com/stm32f0-gpio-tutorial-part-1.html
 
 **Available GPIO Pins**  
 
