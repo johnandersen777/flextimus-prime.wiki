@@ -16,7 +16,7 @@ Set up project schedule in MS Project
 
 Got Nucleo dev board running on Linux system  
 Found documentation for GPIO pin layout and memory mapped addresses  
+Modified working test code to turn on an LED with a GPIO pin
 
 To do list:  
-Test code to light up some LED's / buzzer  
 Get pseudocode for project started
