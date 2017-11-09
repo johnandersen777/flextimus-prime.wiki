@@ -16,7 +16,7 @@
   * build with `make`
 * plug in Nucleo
 * run `st-util` to start debugging/flashing daemon
-* grab a new terminal, switch to code directory, and run `arm-none-eabi-gdb main.elf`
+* grab a new terminal, switch to code directory, and run `arm-none-eabi-gdb main.elf` OR `arm-none-eabi-gdb -tui main.elf`
 * attach to debugging daemon using `tar extended-remote :4242`
 * load code using `load`
 * resume executing using `cont`
