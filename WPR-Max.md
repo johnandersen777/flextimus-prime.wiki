@@ -32,7 +32,7 @@ Next week:
 * Begin board layout
 * Possess physical parts
 
-**Week 4**
+**Week 5**
 
 Accomplished:
 * Finish final schematic
@@ -49,3 +49,22 @@ To do:
 * Finish preliminary board layout
 * Document full processor functionality
 * Create first protoype
+
+**Week 6**
+
+Accomplished:
+* Finish preliminary board layout
+* Document full processor functionality
+* Ordered some parts
+* Started prototype
+
+Problems:
+* Auto-routing took some rearranging of parts, still good layout though
+
+To do:
+* Finish ordering parts for PCB
+* Create first protoype
+
+Next Week:
+* Finish ordering parts
+* Finish prototype
