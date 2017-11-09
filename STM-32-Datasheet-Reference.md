@@ -4,6 +4,7 @@
 2. [Programming Manual](http://www.st.com/content/ccc/resource/technical/document/programming_manual/fc/90/c7/17/a1/44/43/89/DM00051352.pdf/files/DM00051352.pdf/jcr:content/translations/en.DM00051352.pdf)
 3. [Datasheet](http://www.st.com/content/ccc/resource/technical/document/datasheet/52/ad/d0/80/e6/be/40/ad/DM00105814.pdf/files/DM00105814.pdf/jcr:content/translations/en.DM00105814.pdf)
 4. [Drivers](https://my.st.com/content/ccc/resource/technical/software/firmware/77/53/ee/f2/dc/34/46/19/stm32f0_stdperiph_lib.zip/files/stm32f0_stdperiph_lib.zip/jcr:content/translations/en.stm32f0_stdperiph_lib.zip)
+5. [Nucleo](http://www.st.com/content/ccc/resource/technical/document/user_manual/e3/0e/88/05/e8/74/43/a0/DM00231744.pdf/files/DM00231744.pdf/jcr:content/translations/en.DM00231744.pdf)
 
 Table 10. Alternate function mapping
 
