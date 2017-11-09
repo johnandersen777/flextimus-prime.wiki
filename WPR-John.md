@@ -13,3 +13,7 @@
 
 1. Started on prototype
 2. Got the board up and running and will commit the code up on Monday.
+
+ ## Week 6
+
+1. Pushed up base code, got hung up trying to make QEMU stuff work.
