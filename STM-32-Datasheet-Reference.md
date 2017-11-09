@@ -6,13 +6,17 @@
 
 Table 10. Alternate function mapping
 
-AHB to APB bridge (APB)
+## AHB to APB bridge (APB)
+
 The AHB to APB bridge provides full synchronous connections between the AHB and the
 APB bus.
+
 Refer to Section 2.2.2: Memory map and register boundary addresses for the address
 mapping of the peripherals connected to this bridge.
+
 After each device reset, all peripheral clocks are disabled (except for the SRAM and Flash).
 Before using a peripheral you have to enable its clock in the RCC_AHBENR,
 RCC_APB2ENR or RCC_APB1ENR register.
-Note: When a 16- or 8-bit access is performed on an APB register, the access is transformed into
+
+> When a 16- or 8-bit access is performed on an APB register, the access is transformed into
 a 32-bit access: the bridge duplicates the 16- or 8-bit data to feed the 32-bit vector.
