@@ -12,4 +12,6 @@ Weekly Progress Reports
 * [Max](WPR-Max)
 * [Grant](WPR-fouric)
 
+Weekly Assignment: Preliminary Layout: at flextimus-prime.brd
+
 [Original Project Ideas](Project-Ideas)
