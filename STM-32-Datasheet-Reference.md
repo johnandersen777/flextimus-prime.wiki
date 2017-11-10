@@ -6,6 +6,12 @@
 4. [Drivers](https://my.st.com/content/ccc/resource/technical/software/firmware/77/53/ee/f2/dc/34/46/19/stm32f0_stdperiph_lib.zip/files/stm32f0_stdperiph_lib.zip/jcr:content/translations/en.stm32f0_stdperiph_lib.zip)
 5. [Nucleo](http://www.st.com/content/ccc/resource/technical/document/user_manual/e3/0e/88/05/e8/74/43/a0/DM00231744.pdf/files/DM00231744.pdf/jcr:content/translations/en.DM00231744.pdf)
 
+## Pin Usage
+
+| Internal Function | External I/O | Pins Used |
+|---|---|---|
+| ADC | Flex Sensor | PA0-PA7, PB0, PB1 |
+
 Table 10. Alternate function mapping
 
 ## AHB to APB bridge (APB)
