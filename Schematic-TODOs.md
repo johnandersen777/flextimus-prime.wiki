@@ -26,3 +26,5 @@ Was this board autorouted? Don't do that!
 No ground plane on the bottom layer? No stitching vias?  
 Move your bypass caps as close in to the IC as you can.  
 Minor  
+
+50mil power lines
