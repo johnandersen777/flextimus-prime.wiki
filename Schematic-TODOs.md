@@ -1,5 +1,4 @@
-Schematic and final board layout TODOs:  
- * Replace LEDs with surface mount LEDs
+Schematic and final board layout TODOs: 
  * Replace inductor with 0603 surface mount ball inductor
  * Replace processor with decided alternative (either new package, or G alternative)
  * Fix routing (hand route, thicker power lines, bottom ground plane, use vias)
