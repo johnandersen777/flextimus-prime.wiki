@@ -1,6 +1,6 @@
 Schematic and final board layout TODOs: 
- * Replace inductor with 0603 surface mount ball inductor
- * Replace processor with decided alternative (either new package, or G alternative)
+ * Replace inductor with 0603 surface mount ferrite ball inductor
+ * Replace processor with decided alternative (u6 package, Andrew okay'd it)
  * Fix routing (hand route, thicker power lines, bottom ground plane, use vias)
  * Other Andrew feedback:  
 Hi!  
