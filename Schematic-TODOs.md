@@ -3,11 +3,7 @@ Schematic and final board layout TODOs:
  * Replace processor with decided alternative (u6 package, Andrew okay'd it) (DONE)  
  * Fix routing (hand route, thicker power lines, bottom ground plane, use vias)
  * Other Andrew feedback:  
-Hi!  
-Overall: Nice work!  
-Collab site  
-OK  
-Schematic  
+ * * Schematic  
 CRITICAL  
 UNRESOLVED ERC ERROR.  (easy to resolve, just replace the ground) (DONE)  
 Major  
