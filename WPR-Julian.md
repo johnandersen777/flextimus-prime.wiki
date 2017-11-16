@@ -19,7 +19,7 @@ Found documentation for GPIO pin layout and memory mapped addresses
 Modified working test code to turn on an LED with a GPIO pin
 
 ***
-**Week 7**
+**Week 7**  
 Contemplated Pseudocode for functionality of I/O
 
 To do list:  
