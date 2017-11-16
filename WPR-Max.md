@@ -68,3 +68,22 @@ To do:
 Next Week:
 * Finish ordering parts
 * Finish prototype
+
+**Week 7**
+
+Accomplished:
+* Ordered all parts!
+* Received most of them already!
+* Auto-routing wasn't good layout, at all. Did better routing.
+* Submitted board layout to OSHpark!
+
+Problems:
+* No current road blocks. Slightly behind schedule on finalized prototype and code modules.
+
+To do:
+* Create first board test
+* Complete LCD driver port
+
+Next Week:
+* Finish prototype
+* Assemble first board
