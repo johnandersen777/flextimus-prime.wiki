@@ -17,3 +17,7 @@
  ## Week 6
 
 1. Pushed up base code, got hung up trying to make QEMU stuff work.
+
+## Week 7
+
+1. Integrated the CMSIS libs and the drivers from ST
