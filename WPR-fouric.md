@@ -16,8 +16,10 @@
 * Helped team members to get Nucleo development toolchain working.
 * Provided minor assistance with board layout.
 
+## Week 7
+* Routed final board.
+* Ordered about 20% of parts.
+
 ### To-do:
-* Develop bare-minimum code necessary to read data from the flex sensor.
-* Order components.
 * Start engineering log.
 * Test buzzer circuit given in https://product.tdk.com/info/en/catalog/datasheets/piezoelectronic_buzzer_ps_en.pdf
