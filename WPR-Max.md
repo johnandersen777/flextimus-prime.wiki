@@ -87,3 +87,19 @@ To do:
 Next Week:
 * Finish prototype
 * Assemble first board
+
+**Week 8**
+
+Accomplished:
+* Completed LCD driver port
+* Received PCBs from OshPark. 
+
+Problems:
+* No current road blocks. 
+
+To do:
+* Create first board test
+
+Next Week:
+* Create solder screen for ease of soldering surface mount parts
+* Assemble first board
