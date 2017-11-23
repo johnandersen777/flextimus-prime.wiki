@@ -20,7 +20,20 @@ Modified working test code to turn on an LED with a GPIO pin
 
 ***
 **Week 7**  
+
 Contemplated Pseudocode for functionality of I/O
 
-To do list:  
-Finish Pseudocode
+***
+**Week 8**    
+
+Finished basic version of Pseudocode  
+Got rough layout of base code done  
+Got buttons to interact with processor to turn on status LED's  
+Solved issue of code suddenly not working for no apparent reason  
+
+TODO:  
+Button Debouncing  
+Interface with flex sensor  
+Clean up code  
+Documentation  
+Work on additional features  
