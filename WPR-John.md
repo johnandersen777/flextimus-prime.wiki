@@ -21,3 +21,7 @@
 ## Week 7
 
 1. Integrated the CMSIS libs and the drivers from ST
+
+## Week 8
+
+1. Got the ADC working without interrupts.
