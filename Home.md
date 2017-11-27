@@ -5,6 +5,7 @@ Welcome to the Flextimus Prime wiki.
 * [Final Schematic](https://github.com/pdxjohnny/flextimus-prime/blob/master/final-schematic.sch)  
 * [Schematic EPF file](https://github.com/pdxjohnny/flextimus-prime/blob/master/flextimus-prime/eagle.epf)
 * [Project Schedule](https://github.com/pdxjohnny/flextimus-prime/blob/master/Team7_FlextimusPrime_Schedule.mpp)
+* [Test Plan](Test-Plan)
 
 Weekly Progress Reports
 * [John](WPR-John)
