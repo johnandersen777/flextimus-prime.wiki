@@ -25,3 +25,7 @@
 ## Week 8
 
 1. Got the ADC working without interrupts.
+
+## Week 9
+
+1. Merging Julian's work with the ADC work and moving to interrupt driven. (In Progress)
