@@ -103,3 +103,20 @@ To do:
 Next Week:
 * Create solder screen for ease of soldering surface mount parts
 * Assemble first board
+
+**Week 9**
+
+Accomplished:
+* Parts organized and non surface mount components prepared
+* Finalized test plan
+
+Problems:
+* Part delays from ordering, including solder stencil
+
+To do:
+* Assemble first board
+* Perform final testing
+
+Next Week:
+* Create presentation
+* Give demo
