@@ -20,6 +20,5 @@
 * Routed final board.
 * Ordered about 20% of parts.
 
-### To-do:
-* Start engineering log.
-* Test buzzer circuit given in https://product.tdk.com/info/en/catalog/datasheets/piezoelectronic_buzzer_ps_en.pdf
+## Week 9
+* Helped to assemble first test board.
