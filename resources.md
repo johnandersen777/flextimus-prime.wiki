@@ -16,6 +16,7 @@ Documents:
  * STM32F0xx technical reference manual: http://www.st.com/resource/en/reference_manual/dm00031936.pdf
  * STM32F0xx datasheet: http://www.st.com/resource/en/datasheet/stm32f042k6.pdf
  * STM32F0xxx programming manual: http://www.st.com/content/ccc/resource/technical/document/programming_manual/fc/90/c7/17/a1/44/43/89/DM00051352.pdf/files/DM00051352.pdf/jcr:content/translations/en.DM00051352.pdf
+ * LCD HD44780 standard: http://www.playembedded.org/blog/wp-content/uploads/2016/04/Datasheet_HD44780.pdf
 
 ### Programming
 
