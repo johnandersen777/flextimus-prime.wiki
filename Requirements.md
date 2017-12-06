@@ -43,11 +43,11 @@ Should have user input response time of no longer than 100ms.
 
 **Economic:**  
 SHOULD:  
-Total hardware price per unit should not exceed $100 (temporary value).  
+Total hardware price per unit should not exceed $100.  
 
 **Energy:**
 SHOULD:    
-Should be able to function for x amount of time (x to be determined)    
+Should be able to function for 1 hour continuously.    
 
 **Manufacturing:**
 MUST:  
